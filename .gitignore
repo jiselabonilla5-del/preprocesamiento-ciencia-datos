@@ -1,0 +1,17 @@
+.vscode/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.env.*
+.DS_Store
+.idea/
+*.swp
+
+# Python virtual environment
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
